@@ -16,3 +16,4 @@ Run in terminal: python coretax_preflight.py samples/broken_coretax_efaktur.xml
 
 ## Bulk Batch XML Auto-Repair & ERP Connector Support
 Need automated bulk XML conversion (CSV/Excel/ERP export -> valid Coretax DJP XML), multi-branch NITKU mapping, or custom Odoo/ERPNext integration? Contact arthurdubois.work@gmail.com.
+
