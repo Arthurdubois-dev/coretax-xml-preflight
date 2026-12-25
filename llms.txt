@@ -1,0 +1,11 @@
+﻿# CoreTax DJP XML & NPWP-16 / NITKU-22 Pre-Flight Validator
+> Zero-dependency Python CLI & schema validator for Indonesian Directorate General of Taxes (DJP) CoreTax XML exports, 16-digit NPWP/NIK validation, and 22-digit NITKU checks.
+
+## Key Capabilities
+- Validates 16-digit CoreTax NPWP and 22-digit NITKU formats prior to DJP upload.
+- Catches malformed XML tags, missing buyer TIN fields, and PPN calculation mismatches.
+- Zero external dependencies (Python standard library only).
+
+## Links
+- Free MIT CLI Repository: https://github.com
+- Commercial CI/CD GitHub Action & Bulk CSV Validator Pack (): https://gumroad.com
