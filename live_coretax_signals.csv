@@ -1,0 +1,43 @@
+﻿captured_utc,query,state,title,author,updated_at,url
+2026-12-21,coretax xml,open,[ADD] l10n_th_edi_inet: sign e-Tax documents through INET,erle-odoo,2026-12-21T06:47:38Z,https://github.com/odoo/odoo/pull/307944
+2026-12-21,coretax xml,open,[IMP] l10n_id: add the SPT Masa PPN return,jand-odoo,2026-12-21T05:47:44Z,https://github.com/odoo/odoo/pull/289825
+2026-12-21,coretax xml,open,Tambah delapan modul kustom Odoo 18 untuk SPKN,rucisoft-web,2026-12-21T03:43:18Z,https://github.com/rucisoft-web/spkn-odoo-addons/pull/1
+2026-12-21,coretax xml,open,Custom fields shifting / going missing after site update (field_order overwritten by fixtures),erp-del,2026-12-20T19:57:27Z,https://github.com/agile-technica/erpnext-indonesia-localization/issues/180
+2026-12-21,coretax xml,closed,docs(roadmap): update finalization marathon after P2 P6 merges,saintmi,2026-12-20T15:29:47Z,https://github.com/saintmi/lumivara/pull/59
+2026-12-21,coretax xml,closed,"docs(payroll): B6.1 SPEC + references (athera_payroll, athera_l10n_id_payroll)",atheradigitalsolution,2026-12-20T03:51:22Z,https://github.com/athera-digital/athera-odoo-shared/pull/76
+2026-12-21,coretax xml,closed,feat(tax): add CoreTax XML XSD validation preview button and dialog,oppytut,2026-12-19T12:26:06Z,https://github.com/gmedia/erp/issues/1789
+2026-12-21,coretax xml,closed,feat(tax): add CoreTax XML XSD validation preview button and dialog,oppytut,2026-12-19T12:25:55Z,https://github.com/gmedia/erp/pull/1790
+2026-12-21,coretax xml,closed,"feat: credit/debit notes, SLA restitution, flexible PPN/DPP Nilai Lain, and Coretax/e-Faktur export (#10)",kurniawandwiyulianto1993,2026-12-19T11:43:51Z,https://github.com/wardix/telcore/pull/41
+2026-12-21,coretax xml,closed,feat(tax): wire CoreTax XML XSD validator into export job and add preview validation endpoint,oppytut,2026-12-19T11:23:30Z,https://github.com/gmedia/erp/issues/1784
+2026-12-21,efaktur coretax,open,[19.0][MIG] l10n_id_efaktur_coretax load + l10n_at/es/tw/latam_invoice noop,dnplkndll,2026-12-19T17:29:45Z,https://github.com/ledoent/OpenUpgrade/pull/95
+2026-12-21,efaktur coretax,closed,[IMP] l10n_id_efaktur_coretax: transaction code improvements,ppat-odoo,2026-12-18T01:43:54Z,https://github.com/odoo/odoo/pull/306998
+2026-12-21,efaktur coretax,open,[FIX] l10n_id_efaktur_coretax: prevent crash when importing product code,vrushibh,2026-12-17T10:41:02Z,https://github.com/odoo/odoo/pull/310959
+2026-12-21,efaktur coretax,open,"P5 — Verify Odoo Indonesia localization, Coretax XML and edition boundary",saintmi,2026-12-17T07:55:55Z,https://github.com/saintmi/lumivara-erp/issues/3
+2026-12-21,efaktur coretax,closed,feat: athera_3pl PPN besaran tertentu (code 05) + Coretax XML (Phase 1 step 8.3),atheradigitalsolution,2026-12-16T07:45:54Z,https://github.com/athera-digital/athera-odoo-shared/pull/35
+2026-12-21,efaktur coretax,closed,feat: 3PL demo script logistics.py (Phase 1 step 8.4),atheradigitalsolution,2026-12-16T06:55:57Z,https://github.com/athera-digital/athera-odoo-shared/pull/36
+2026-12-21,efaktur coretax,closed,docs: logistics (3PL) audit and plan (Phase 1 step 8.1),atheradigitalsolution,2026-12-16T06:03:44Z,https://github.com/athera-digital/athera-odoo-shared/pull/33
+2026-12-21,efaktur coretax,closed,[ADD] l10n_id_pajakio,fw-bot,2026-12-15T19:29:16Z,https://github.com/odoo/odoo/pull/308349
+2026-12-21,erpnext indonesia localization,open,[HYDRA] Paid work lead watch,github-actions[bot],2026-12-21T09:45:25Z,https://github.com/p1ngtoohigh/Jarvus-Pub/issues/1
+2026-12-21,erpnext indonesia localization,open,Revenue reset: prioritize verified cashflow over infrastructure,gsantarpino-source,2026-12-19T02:03:08Z,https://github.com/me-fake-you/clearsheet-offers/issues/3
+2026-12-21,erpnext indonesia localization,open,[LIC-04] Draft license recommendation for the Lumivara custom app — owner decision required (no LICENSE change),saintmi,2026-12-18T13:21:56Z,https://github.com/saintmi/lumivara-erp/issues/5
+2026-12-21,erpnext indonesia localization,closed,chore: refresh stars,frappe-pr-bot,2026-12-14T17:47:58Z,https://github.com/frappe/marketplace/pull/990
+2026-12-21,erpnext indonesia localization,open,PMO as a product: the route from RIS to a reseller-fed SaaS,ariefsaid,2026-12-14T05:55:57Z,https://github.com/ariefsaid/PMO/issues/459
+2026-12-21,erpnext indonesia localization,open,RIS goes live: first-client delivery route,ariefsaid,2026-12-14T05:55:55Z,https://github.com/ariefsaid/PMO/issues/450
+2026-12-21,erpnext indonesia localization,closed,Fix silly,ljain112,2026-12-03T07:25:11Z,https://github.com/ljain112/erpnext/pull/21
+2026-12-21,erpnext indonesia localization,open,"RIS ERPNext: system requirements, credential-rotation runbook, backup/restore procedure",ariefsaid,2026-12-01T04:30:51Z,https://github.com/ariefsaid/PMO/issues/499
+2026-12-21,erpnext indonesia localization,closed,fix(core): stop re-fetching an app the bench already holds when its repo slug differs,karotkriss,2026-10-30T23:23:27Z,https://github.com/karotkriss/caffeinated-whale-cli/pull/319
+2026-12-21,odoo coretax,open,integration: rebase P3 zero-GL contract and P6 attachment hardening,saintmi,2026-12-20T22:25:07Z,https://github.com/saintmi/lumivara/pull/65
+2026-12-21,odoo coretax,closed,feat(payroll): B6.3 payroll demo script + cash advance account,atheradigitalsolution,2026-12-20T12:20:43Z,https://github.com/athera-digital/athera-odoo-shared/pull/78
+2026-12-21,odoo coretax,closed,fix(p3-05): enforce company isolation for accounting queues,saintmi,2026-12-17T14:14:59Z,https://github.com/saintmi/lumivara/pull/8
+2026-12-21,odoo coretax,closed,feat(p3-05): collections and tax operations queues,saintmi,2026-12-17T12:47:03Z,https://github.com/saintmi/lumivara/pull/6
+2026-12-21,odoo coretax,closed,P3-00 — Provision dedicated saintmi/lumivara repository (completed),saintmi,2026-12-17T08:33:57Z,https://github.com/saintmi/lumivara-erp/issues/1
+2026-12-21,nitku npwp 16,open,M5: replace bimg/libvips with pure-Go image pipeline,wvovaw,2026-12-21T10:20:55Z,https://github.com/wvovaw/Koito/pull/16
+2026-12-21,nitku npwp 16,open,Chore/migrate to material UI,VSurendhar,2026-12-21T10:20:52Z,https://github.com/VSurendhar/keeplink/pull/16
+2026-12-21,nitku npwp 16,closed,Add user guide: in-app Help page and markdown copy,Gordon28533,2026-12-21T10:20:51Z,https://github.com/Gordon28533/cocoa-inventory/pull/16
+2026-12-21,nitku npwp 16,open,三平台生产发布与端到端验收门槛,Garretqaq,2026-12-21T10:20:50Z,https://github.com/Garretqaq/ftpgo/issues/16
+2026-12-21,nitku npwp 16,open,feat(auth): single sign-on with OIDC per organization,simonostendorf,2026-12-21T10:20:50Z,https://github.com/ostendorf-cloud/cve-notifier/pull/16
+2026-12-21,nitku npwp 16,open,0.1.354-20261221 나이스 메뉴 열기 보강,golee75git,2026-12-21T10:20:49Z,https://github.com/golee75git/EduLanuncher/pull/16
+2026-12-21,nitku npwp 16,open,FIFORev routes maturing money away from a bank and back to the same bank within a day,2x2p,2026-12-21T10:20:48Z,https://github.com/julianhilgemann/liquiplan-app/issues/16
+2026-12-21,nitku npwp 16,closed,[factory] Add component tests for Storefront cart and checkout interactions,github-actions[bot],2026-12-21T10:20:57Z,https://github.com/The-weyland-yutani-corporation/meme-sticker-e-commerce-store/issues/16
+2026-12-21,nitku npwp 16,open,Run Linux jobs on the OrbStack VMs and macOS on the Mac mini,Hamelatoire,2026-12-21T10:20:48Z,https://github.com/hamelatoire-plugins/open-saturator/pull/16
+2026-12-21,nitku npwp 16,closed,"App shell: app rail, sidebar, page header, env stripe",philipsens,2026-12-21T10:20:38Z,https://github.com/frankframework/ui-components/issues/16

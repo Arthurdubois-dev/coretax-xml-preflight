@@ -1,0 +1,61 @@
+﻿[ID - BAHASA INDONESIA]
+Subjek: Utilitas CLI open-source (100% offline) untuk pre-validasi XML e-Faktur Coretax DJP
+
+Yth. Tim Teknis ERP / Konsultan Pajak,
+
+Banyak unggahan e-Faktur dari ERP (Odoo, ERPNext, SAP) tertolak di Coretax DJP karena masalah format yang sebenarnya bisa dicek lebih awal, misalnya NPWP yang masih 15 digit, NITKU yang tidak 22 digit, atau selisih pembulatan DPP Nilai Lain (11/12 x harga jual) pada kode transaksi 04.
+
+Kami merilis coretax-xml-preflight, utilitas Python berlisensi MIT yang berjalan 100% offline, tanpa koneksi internet dan tanpa mengirim data apa pun. Alat ini dapat diaudit dan dipakai untuk memeriksa file XML secara lokal sebelum diunggah ke Coretax.
+
+Repositori: https://github.com/Arthurdubois-dev/coretax-xml-preflight
+
+Untuk konversi batch dalam jumlah besar (>100 faktur/bulan) atau integrasi modul kustom, tim kami siap membantu.
+
+Apakah tim Bapak/Ibu berkenan mencoba alat ini pada satu file XML sampel?
+
+Hormat kami,
+Arthur Dubois
+Tim Teknis Integrasi Pajak & ERP
+arthurdubois.work@gmail.com
+
+---
+[EN - ENGLISH]
+Subject: Offline, MIT-licensed CLI pre-validator for Coretax DJP e-Faktur XML
+
+Hello ERP Localization / Tax-Tech Team,
+
+E-Faktur uploads from ERPs such as Odoo, ERPNext and SAP are often rejected by Coretax DJP over format issues that can be caught beforehand: legacy 15-digit NPWP values, NITKU that isn't 22 digits, or rounding differences in DPP Nilai Lain (11/12 x selling price) under transaction code 04.
+
+We've released coretax-xml-preflight, an MIT-licensed Python CLI that runs 100% offline. It makes no network connections and uploads no data, so you can audit it and validate XML files locally before uploading to Coretax.
+
+Repository: https://github.com/Arthurdubois-dev/coretax-xml-preflight
+
+If you need bulk batch conversion (>100 invoices/month) or custom integration, we're happy to help.
+
+Would your team like to try it on a single sample XML file?
+
+Best regards,
+Arthur Dubois
+Tax & ERP Integration Engineering
+arthurdubois.work@gmail.com
+
+---
+[FR - FRANCAIS]
+Objet : Utilitaire CLI open source (100 % hors ligne) de pré-validation des XML e-Faktur Coretax DJP
+
+Bonjour,
+
+De nombreux dépôts e-Faktur issus d'ERP (Odoo, ERPNext, SAP) sont rejetés par Coretax DJP pour des erreurs de format qu'on peut détecter en amont : NPWP encore à 15 chiffres, NITKU qui n'a pas 22 chiffres, ou écarts d'arrondi sur le DPP Nilai Lain (11/12 x prix de vente) pour le code de transaction 04.
+
+Nous avons publié coretax-xml-preflight, un utilitaire Python sous licence MIT, 100 % hors ligne : aucune connexion réseau, aucun transfert de données. Il peut être audité et sert à valider les fichiers XML localement avant leur dépôt dans Coretax.
+
+Dépôt : https://github.com/Arthurdubois-dev/coretax-xml-preflight
+
+Pour des conversions en volume (>100 factures/mois) ou une intégration sur mesure, nous sommes à votre disposition.
+
+Seriez-vous disposé(e) à le tester sur un fichier XML d'exemple ?
+
+Cordialement,
+Arthur Dubois
+Ingénierie Intégration Fiscale & ERP
+arthurdubois.work@gmail.com

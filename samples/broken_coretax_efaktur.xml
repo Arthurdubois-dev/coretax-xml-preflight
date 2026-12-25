@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TaxInvoiceBulk xmlns:xsd="http://w3.org" xmlns:xsi="http://w3.org">
+  <TIN>012345678901234</TIN>
+  <ListOfTaxInvoice>
+    <TaxInvoice>
+      <TaxInvoiceDate>2026-12-21</TaxInvoiceDate>
+      <TaxInvoiceOpt>Normal</TaxInvoiceOpt>
+      <TrxCode>04</TrxCode>
+      <AddInfo></AddInfo>
+      <CustomDoc></CustomDoc>
+      <RefDesc>INV-JKT-2026-881</RefDesc>
+      <FacilityStamp></FacilityStamp>
+      <SellerIDTKU>001234567890123400000</SellerIDTKU>
+      <BuyerTin>098765432109876</BuyerTin>
+      <BuyerDocument>TIN</BuyerDocument>
+      <BuyerCountry>IDN</BuyerCountry>
+      <BuyerDocumentNumber></BuyerDocumentNumber>
+      <BuyerName>PT Nusantara Logistik Mandiri</BuyerName>
+      <BuyerAdress>Jl. Jenderal Sudirman Kav. 52, Jakarta Selatan</BuyerAdress>
+      <BuyerEmail>pajak@nusantaralogistik.co.id</BuyerEmail>
+      <BuyerIDTKU>0098765432109876</BuyerIDTKU>
+      <SerialNo>040.026-0000001</SerialNo>
+      <ListOfGoodService>
+        <GoodService>
+          <Opt>B</Opt>
+          <Code>000000</Code>
+          <Name>Jasa Konsultasi Integrasi Sistem ERP</Name>
+          <Unit>UM.0033</Unit>
+          <Price>10000000.00</Price>
+          <Qty>1</Qty>
+          <TotalDiscount>0.00</TotalDiscount>
+          <TaxBase>10000000.00</TaxBase>
+          <OtherTaxBase>10000000.00</OtherTaxBase>
+          <VATRate>12</VATRate>
+          <VAT>1100000.00</VAT>
+          <STLG>0.00</STLG>
+        </GoodService>
+      </ListOfGoodService>
+    </TaxInvoice>
+  </ListOfTaxInvoice>
+</TaxInvoiceBulk>
