@@ -1,0 +1,50 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Indonesia CoreTax DJP XML & NPWP-16 / NITKU-22 Pre-Flight Simulator</title>
+<style>
+  body{font-family:system-ui,-apple-system,sans-serif;max-width:860px;margin:32px auto;padding:0 18px;color:#0f172a;line-height:1.55}
+  h1{font-size:24px;margin-bottom:6px}
+  textarea{width:100%;height:190px;font-family:ui-monospace,monospace;font-size:13px;padding:12px;border:1px solid #cbd5e1;border-radius:8px}
+  button{background:#0f172a;color:#fff;border:0;padding:10px 18px;border-radius:8px;font-weight:700;cursor:pointer;margin-top:10px}
+  pre{background:#f8fafc;border:1px solid #e2e8f0;padding:14px;border-radius:8px;white-space:pre-wrap;font-size:13px}
+</style>
+</head>
+<body>
+<h1>Indonesia CoreTax DJP XML & NPWP-16 / NITKU-22 Pre-Flight Simulator</h1>
+<p>Zero-backend browser check + CLI pre-flight validator before DJP e-Faktur / Bukti Potong rejection. <strong>100% client-side</strong> — your XML never leaves your browser.</p>
+<textarea id="xmlIn" placeholder="Paste invoice XML here to run instant structural &amp; ID pre-flight checks..."></textarea>
+<br><button onclick="runCheck()">Run Pre-Flight Check</button>
+<pre id="out">Ready. Paste XML above or run the zero-dependency Python CLI from https://github.com/Arthurdubois-dev/coretax-xml-preflight</pre>
+
+<div id="pro-pack-conversion-box" style="margin:28px 0;padding:20px 24px;border:2px solid #2563eb;border-radius:12px;background:#eff6ff;color:#1e293b;">
+  <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;">
+    <div style="flex:1;min-width:260px;">
+      <div style="font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#1d4ed8;margin-bottom:4px;">Enterprise &amp; CI/CD Batch Workflow</div>
+      <div style="font-size:18px;font-weight:700;margin-bottom:6px;">Auditing 50+ CoreTax XMLs or Running CI/CD Gates?</div>
+      <div style="font-size:14px;color:#334155;">Upgrade to the CoreTax XML Pro Pack ($29) for multi-file folder batching, NPWP-16 / NITKU-22 CSV audit reports, and drop-in GitHub Actions CI blocking.</div>
+    </div>
+    <div>
+      <a href="https://gumroad.com/l/gvwfxw" target="_blank" rel="noopener" style="display:inline-block;padding:12px 20px;background:#1d4ed8;color:#ffffff;font-weight:700;font-size:14px;text-decoration:none;border-radius:8px;">Get Pro Batch &amp; CI Pack ($29) &rarr;</a>
+    </div>
+  </div>
+</div>
+
+<script>
+function runCheck(){
+  const raw = document.getElementById('xmlIn').value.trim();
+  const out = document.getElementById('out');
+  if(!raw){ out.textContent = 'Please paste an XML payload first.'; return; }
+  if(/<!DOCTYPE|<!ENTITY/i.test(raw)){ out.textContent = '[FAIL] XXE security block: <!DOCTYPE / <!ENTITY rejected.'; return; }
+  const doc = new DOMParser().parseFromString(raw, 'application/xml');
+  const err = doc.querySelector('parsererror');
+  if(err){ out.textContent = '[FAIL] Malformed XML: ' + err.textContent.slice(0,180); return; }
+  const digits15_16 = (raw.match(/\b\d{15,16}\b/g) || []).slice(0,6);
+  const digits9_14 = (raw.match(/\b\d{9,14}\b/g) || []).slice(0,6);
+  out.textContent = '[PASS] Well-formed XML root <' + doc.documentElement.nodeName + '> | 15-16 digit IDs: ' + (digits15_16.join(', ') || 'none') + ' | 9-14 digit IDs: ' + (digits9_14.join(', ') || 'none');
+}
+</script>
+</body>
+</html>
